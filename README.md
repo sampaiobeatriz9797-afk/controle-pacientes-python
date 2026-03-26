@@ -1,9 +1,12 @@
 # 🏥 Sistema de Controle de Pacientes
 
-Este projeto é um **sistema simples de controle de pacientes desenvolvido em Python**.  
-Ele foi criado com o objetivo de praticar **lógica de programação, estruturas de dados e organização de código**.
+Aplicação desenvolvida em Python para gerenciamento de pacientes, permitindo cadastro, consulta, organização e remoção de dados.
 
-O sistema funciona no **terminal** e permite cadastrar, listar, buscar e remover pacientes.
+Projeto com foco em prática de desenvolvimento backend e manipulação de dados, simulando um sistema real.
+
+O sistema simula um ambiente real de controle de informações, com foco em lógica de programação e manipulação de dados.  
+
+A aplicação é executada via terminal e permite cadastrar, listar, buscar e remover pacientes.
 
 ---
 
@@ -17,7 +20,7 @@ O sistema funciona no **terminal** e permite cadastrar, listar, buscar e remover
 
 ---
 
-## 🧠 Conceitos de programação utilizados
+## 🧠 Conceitos de programação aplicados
 
 Neste projeto foram utilizados conceitos fundamentais da programação em Python:
 
@@ -42,3 +45,8 @@ Neste projeto foram utilizados conceitos fundamentais da programação em Python
 
 ```bash
 git clone https://github.com/sampaiobeatriz9797-afk/controle-pacientes-python.git
+
+cd controle-pacientes-python
+
+python main.py
+```
